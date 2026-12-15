@@ -1,6 +1,6 @@
 import React from 'react'
 
-export default props => {
+const CidadeTable = props => {
 
     const rows = props.cidades.map(cidade => {
         return (
@@ -42,3 +42,5 @@ export default props => {
         </table>
     )
 }
+
+export default CidadeTable
